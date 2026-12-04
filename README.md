@@ -101,18 +101,7 @@
 </p>
 
 ---
-## 📊 GitHub Stats
 
-<div align="center">
-
-<a href="https://github.com/kishlay-bit">
-<img
-  src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishlay-bit&layout=donut&theme=tokyonight&hide_border=false&langs_count=6"
-  alt="Kishlay's Top Languages"
-/>
-</a>
-
-</div>
 
 ## 🌐 Let's Connect
 
